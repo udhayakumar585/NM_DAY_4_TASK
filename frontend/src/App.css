@@ -1,0 +1,107 @@
+/* Add these styles to your existing App.css */
+
+.book-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 14px;
+    min-width: 40px;
+}
+
+.btn-info {
+    background-color: #4299e1;
+    color: white;
+    border: none;
+}
+
+.btn-info:hover:not(:disabled) {
+    background-color: #3182ce;
+}
+
+.btn-success {
+    background-color: #48bb78;
+    color: white;
+    border: none;
+}
+
+.btn-success:hover:not(:disabled) {
+    background-color: #38a169;
+}
+
+.btn-warning {
+    background-color: #ed8936;
+    color: white;
+    border: none;
+}
+
+.btn-warning:hover:not(:disabled) {
+    background-color: #dd6b20;
+}
+
+.btn-danger {
+    background-color: #f56565;
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover:not(:disabled) {
+    background-color: #e53e3e;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.app-footer {
+    background-color: #2d3748;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Loading spinner */
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #667eea;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+}
+
+.no-books {
+    text-align: center;
+    padding: 3rem;
+    background-color: #f7fafc;
+    border-radius: 10px;
+    color: #718096;
+}
+
+.no-books p {
+    margin-bottom: 1rem;
+}
